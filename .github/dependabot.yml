@@ -5,25 +5,30 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
-    open-pull-requests-limit: 5
-
-      # Group patch bumps into one PR (less noise); minor/major stay
-      # individual so the auto-merge workflow can classify each.
+    open-pull-requests-limit: 3
     groups:
-      patch-updates:
+      security-updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      minor-and-patch:
         applies-to: version-updates
         update-types:
+          - minor
           - patch
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
       day: "monday"
-    open-pull-requests-limit: 5
-      # Group patch bumps into one PR (less noise); minor/major stay
-      # individual so the auto-merge workflow can classify each.
+    open-pull-requests-limit: 3
     groups:
-      patch-updates:
+      security-updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      minor-and-patch:
         applies-to: version-updates
         update-types:
+          - minor
           - patch
