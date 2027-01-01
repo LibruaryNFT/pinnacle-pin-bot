@@ -514,7 +514,7 @@ function formatPrice(price) {
 }
 
 function composeTweet({ usd, chars, ed }) {
-  return `$${formatPrice(usd)} — ${chars} just sold on @DisneyPinnacle\nhttps://disneypinnacle.com/pin/${ed.id}`;
+  return `$${formatPrice(usd)} — ${chars} just sold on Disney Pinnacle\nhttps://disneypinnacle.com/pin/${ed.id}`;
 }
 
 /* ── Flow Functions ─────────────────────────────────────── */

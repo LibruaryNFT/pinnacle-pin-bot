@@ -157,7 +157,9 @@ describe("composeTweet", () => {
 
     expect(tweet).toContain("$500");
     expect(tweet).toContain("Mickey Mouse, Donald Duck");
-    expect(tweet).toContain("@DisneyPinnacle");
+    expect(tweet).toContain("just sold on Disney Pinnacle");
+    // X automation rules: no unsolicited automated @mentions.
+    expect(tweet).not.toContain("@");
     expect(tweet).toContain("https://disneypinnacle.com/pin/42");
   });
 });
